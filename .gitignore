@@ -1,0 +1,14 @@
+.DS_Store
+.obsidian/
+.openviking/
+~/
+.idea/
+.vscode/
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials.json
+secrets.*
