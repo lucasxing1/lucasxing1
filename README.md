@@ -17,6 +17,10 @@
 
 一本从产品视角出发的 AI Agent 实践手册，包含架构说明、工作流检查清单、评估框架和可复用的产品模板。
 
+### [AI DRI Playbook](https://github.com/lucasxing1/AI-DRI-Playbook)
+
+一套面向 AI 时代端到端 Ownership 的中英双语方法论，包含真实需求识别、快速验证、使用跟踪、阻碍升级和失败复盘模板。
+
 ## 产品原则
 
 - 从真实用户任务出发，而不是从模型能力出发。
@@ -48,6 +52,10 @@ I turn model capabilities into reliable product experiences through clear workfl
 #### [AI Agent Product Handbook](https://github.com/lucasxing1/AI-Agent-Product-Handbook)
 
 A product-first handbook for designing reliable AI Agent products, including architecture guidance, workflow checklists, evaluation frameworks, and reusable product templates.
+
+#### [AI DRI Playbook](https://github.com/lucasxing1/AI-DRI-Playbook)
+
+A bilingual framework for AI-era end-to-end ownership, with reusable templates for opportunity validation, usage tracking, escalation, and retrospectives.
 
 ### Product Principles
 
