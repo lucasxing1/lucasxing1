@@ -1,72 +1,31 @@
-# Lucas
+# Lucas Xing
 
-**AI 产品经理｜Agentic AI、AIGC、企业智能化与 AI 商业应用**
+**AI 产品经理 · Agent 全栈开发 ｜ Digital coworkers & personal agents**
 
-我关注如何把模型能力转化为可靠、可评估、可落地的产品体验，通过清晰的工作流、确定性工程边界、完整的异常处理和可衡量的评估体系连接技术能力与真实用户任务。
+我喜欢把“这件事能不能交给智能体”做成一个可以亲手验证的产品。最近在做两个 Agent。一个从项目记录里整理客户跟进事项，另一个在会议之间帮人留出专注时间。
 
-## AI PM 开源矩阵（Methodology → Execution → Governance）
+[和我的数字分身聊聊](https://lucas-xing.lucasxing.chatgpt.site/)　·　[体验 Agent Desk](https://lucasxing1.github.io/agent-desk/)　·　[阅读源码](https://github.com/lucasxing1/agent-desk)
 
-```mermaid
-flowchart LR
-  M["Methodology (方法论)<br/>AI-DRI-Playbook"] --> E["Execution (可执行工具与 Skills)<br/>ai-pm-delivery-kit"]
-  E --> G["Governance (架构与评估治理)<br/>AI-Agent-Product-Handbook"]
-  G --> M
-```
+## 给我一分钟，试三件事
 
-| 开源仓库 | 定位 | 核心内容 |
-|---|---|---|
-| [**ai-pm-delivery-kit**](https://github.com/lucasxing1/ai-pm-delivery-kit) | **Execution（可执行交付套件）** | 5 个跨 Agent 渐进式披露 Skills、4 个零依赖 Python 3 CLI（`Decimal` 对账、5 维离线评估门禁、隐私与 Skill 校验）及 CI 门禁 |
-| [**AI-Agent-Product-Handbook**](https://github.com/lucasxing1/AI-Agent-Product-Handbook) | **Governance（架构与上线治理）** | Agent 产品基础、渐进式披露上下文架构、Workflow 检查表、风险分级验证门禁与评估框架 |
-| [**AI-DRI-Playbook**](https://github.com/lucasxing1/AI-DRI-Playbook) | **Methodology（AI 时代 DRI 方法论）** | 面向 AI 时代端到端 Ownership 的中英双语框架，涵盖需求识别、快速验证、使用跟踪、阻碍升级与复盘模板 |
+| 你可以动手改什么 | 看它如何处理 | 看实现 |
+| --- | --- | --- |
+| [数字员工](https://lucasxing1.github.io/agent-desk/#work) · 删掉一位负责人 | 定位到缺信息的记录，暂停起草跟进邮件 | [来源校验](https://github.com/lucasxing1/agent-desk/blob/main/docs/tasks.mjs) |
+| [Personal Agent](https://lucasxing1.github.io/agent-desk/#personal) · 给会议前后各留十分钟 | 重新找出 45 分钟的空档，由你决定是否记住偏好 | [工具调用与确认](https://github.com/lucasxing1/agent-desk/blob/main/docs/runtime.mjs) |
+| [模型回放](https://lucasxing1.github.io/agent-desk/#replay) · 打开第六个案例 | 小模型把水果沙拉交给日程助理，程序在读取日程前拦截 | [运行记录](https://github.com/lucasxing1/agent-desk/blob/main/docs/replay.json) |
 
-## 关注方向
+网页默认运行本地规则。回放记录来自 Qwen3-0.6B 在六个虚构任务上的实际选择。你可以在自己的电脑上[接入模型](https://github.com/lucasxing1/agent-desk#run-it)，修改任务、查看每步结果。
 
-- Agent 产品架构、工作流设计与工具调用
-- AI 产品评估：生成质量、任务成功、用户体验与业务价值
-- AIGC 与多模态内容生产工作流
-- RAG、推荐系统与 AI 辅助决策产品
+## 我怎么做 Agent 产品
 
-## 产品原则
-
-- 从真实用户任务出发，而不是从模型能力出发。
-- 让确定性逻辑（计算、权限、校验）保持确定，不交给模型自由发挥。
-- 把失败处理、恢复机制和人工介入设计为主流程的一部分。
-- 只使用原创内容、公开信息和合成示例进行公开建设。
-
-## 公开内容边界
-
-本主页及关联项目只使用公开信息、原创方法论或合成示例，不包含任何雇主、客户、用户或内部项目的保密信息。
+- [AI Agent Product Handbook](https://github.com/lucasxing1/AI-Agent-Product-Handbook)　拆解用户任务、工具边界和人工介入时机。
+- [AI PM Delivery Kit](https://github.com/lucasxing1/ai-pm-delivery-kit)　把需求评审、实现、评测和发布检查写成 5 个技能及 4 个 Python 工具。
+- [AI DRI Playbook](https://github.com/lucasxing1/AI-DRI-Playbook)　从验证需求到跟踪实际使用，记录负责人如何做取舍。
 
 ---
 
-## English
+### English
 
-**AI Product Manager focused on Agentic AI, AIGC, enterprise automation, and AI-powered commerce.**
+I’m Lucas, an AI product manager and full-stack agent developer. I build digital coworkers and personal agents, with a focus on tool use, memory, human review and failure analysis.
 
-I turn model capabilities into reliable product experiences through clear workflows, deterministic engineering boundaries, complete failure handling, and measurable evaluation systems that connect technology with real user tasks.
-
-### AI PM Open-Source Matrix
-
-| Repository | Role | Highlights |
-|---|---|---|
-| [**ai-pm-delivery-kit**](https://github.com/lucasxing1/ai-pm-delivery-kit) | **Execution** | 5 portable cross-agent skills, 4 zero-dependency Python 3 CLI operators (`Decimal` reconciliation, 5-axis eval gate, privacy & skill guards), and CI release gates |
-| [**AI-Agent-Product-Handbook**](https://github.com/lucasxing1/AI-Agent-Product-Handbook) | **Governance** | Agent product fundamentals, progressive-disclosure skill architecture, workflow checklists, risk-tiered verification, and evaluation frameworks |
-| [**AI-DRI-Playbook**](https://github.com/lucasxing1/AI-DRI-Playbook) | **Methodology** | A bilingual framework for AI-era end-to-end ownership, with reusable templates for opportunity validation, usage tracking, escalation, and retrospectives |
-
-### Focus
-
-- Agent product architecture, workflow design, and tool use
-- AI product evaluation across quality, task success, experience, and business value
-- AIGC and multimodal creator workflows
-- RAG, recommendation, and AI-assisted decision products
-
-### Product Principles
-
-- Start with a real user task, not a model capability.
-- Keep deterministic logic (math, permissions, validation) deterministic.
-- Design failures, recovery, and human review as part of the main workflow.
-- Build in public with original content, public information, and synthetic examples.
-
-### Public Content Boundary
-
-Everything shared here is based on public information, original frameworks, or synthetic examples. No confidential employer, client, user, or internal project material is included.
+Try changing a source record or a calendar preference in [Agent Desk](https://lucasxing1.github.io/agent-desk/). The [design notes](https://github.com/lucasxing1/agent-desk/blob/main/DESIGN.md) explain a real routing error on a synthetic task and how a separate check caught it. For a guided introduction, [meet my digital twin](https://lucas-xing.lucasxing.chatgpt.site/?lang=en).
