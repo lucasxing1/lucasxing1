@@ -24,8 +24,12 @@
 
 开完客户会，销售要翻多份记录才能写一封跟进邮件。[试用客户跟进助手](https://lucasxing1.github.io/agent-desk/#work)，从模拟记录里找出待办和负责人，核对出处，下载可编辑的会后邮件。[实现细节](https://github.com/lucasxing1/agent-desk)
 
+## 订单对账评测台
+
+同一 SKU 供应商给出两行记录，调换顺序会不会改变 Agent 决策？[试用 OrderCheck 演示](https://lucasxing1.github.io/agentlab/#order)，在 20 组边界用例上对比 3 套基线并导入本地模型评测。[实现细节](https://github.com/lucasxing1/agentlab)
+
 ### More about my work
 
 I’m an AI product manager and full-stack developer building personal agents and digital coworkers. [Career Matrix](https://github.com/lucasxing1/career-matrix/blob/main/README.en.md) helps people find roles, tailor resumes to evidence and respond to recruiters. [Meet my digital twin](https://lucas-xing.lucasxing.chatgpt.site/?lang=en) for a guided introduction.
 
-[AI PM Delivery Kit](https://github.com/lucasxing1/ai-pm-delivery-kit)　·　[Agent Product Handbook](https://github.com/lucasxing1/AI-Agent-Product-Handbook)　·　[AI DRI Playbook](https://github.com/lucasxing1/AI-DRI-Playbook)
+[AgentLab](https://github.com/lucasxing1/agentlab)　·　[AI PM Delivery Kit](https://github.com/lucasxing1/ai-pm-delivery-kit)　·　[Agent Product Handbook](https://github.com/lucasxing1/AI-Agent-Product-Handbook)　·　[AI DRI Playbook](https://github.com/lucasxing1/AI-DRI-Playbook)
