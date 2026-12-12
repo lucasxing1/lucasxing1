@@ -6,7 +6,11 @@
 
 [和我的数字分身聊聊](https://lucas-xing.lucasxing.chatgpt.site/)　·　[体验 Agent Desk](https://lucasxing1.github.io/agent-desk/)　·　[阅读源码](https://github.com/lucasxing1/agent-desk)
 
-## 给我一分钟，试三件事
+## 先试一个常见的意外
+
+[刚排好的学习时间，突然被临时会议占了。](https://lucasxing1.github.io/agent-desk/resume.html) 点「暂存这次任务」，刷新后选择临时会议，再恢复任务。你能看到助理重新检查空档，把 10:00 的建议调整到 15:00，并等你再次确认。在另一个标签页恢复同一任务，旧版建议就失效了。[我是怎么处理任务恢复和重复确认的](https://github.com/lucasxing1/agent-desk/blob/main/RESUME.md)
+
+## 还有三个可以动手改的地方
 
 | 你可以动手改什么 | 看它如何处理 | 看实现 |
 | --- | --- | --- |
@@ -34,4 +38,4 @@
 
 I’m Lucas, an AI product manager and full-stack agent developer. I build digital coworkers and personal agents, with a focus on tool use, memory, human review and failure analysis.
 
-Try changing a source record or a calendar preference in [Agent Desk](https://lucasxing1.github.io/agent-desk/). The [design notes](https://github.com/lucasxing1/agent-desk/blob/main/DESIGN.md) explain a real routing error on a synthetic task and how a separate check caught it. The [interactive study](https://lucasxing1.github.io/agent-desk/study.html) shows how changing option order affected the model on 24 synthetic tasks. For a guided introduction, [meet my digital twin](https://lucas-xing.lucasxing.chatgpt.site/?lang=en).
+Try [resuming an interrupted task](https://lucasxing1.github.io/agent-desk/resume.html) after a new meeting takes the original time slot. You can also change a source record or a calendar preference in [Agent Desk](https://lucasxing1.github.io/agent-desk/). The [design notes](https://github.com/lucasxing1/agent-desk/blob/main/DESIGN.md) explain a real routing error on a synthetic task and how a separate check caught it. The [interactive study](https://lucasxing1.github.io/agent-desk/study.html) shows how changing option order affected the model on 24 synthetic tasks. For a guided introduction, [meet my digital twin](https://lucas-xing.lucasxing.chatgpt.site/?lang=en).
