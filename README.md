@@ -16,6 +16,12 @@
 
 网页默认运行本地规则。回放记录来自 Qwen3-0.6B 在六个虚构任务上的实际选择。你可以在自己的电脑上[接入模型](https://github.com/lucasxing1/agent-desk#run-it)，修改任务、查看每步结果。
 
+## 最近一次调试
+
+[同一个请求，换一下工具顺序会怎样？](https://lucasxing1.github.io/agent-desk/study.html#A02) 我在 24 条模拟任务上测试了全部 6 种排列。原版工具说明下，18 条任务的模型选择会随位置变化。你可以切换说明，看到哪些误选减少了，又有哪些正常任务被多问了一次。
+
+另一组测试里，我发现助理有时会先读日程再判断任务是否能做。把检查放到调用前，8 个已知反例里，提前读取模拟日程从 4 次降到 0 次。[看两轮模型记录与修复前后的测试](https://github.com/lucasxing1/agent-desk/blob/main/EVALUATION.md)。
+
 ## 我怎么做 Agent 产品
 
 - [AI Agent Product Handbook](https://github.com/lucasxing1/AI-Agent-Product-Handbook)　拆解用户任务、工具边界和人工介入时机。
@@ -28,4 +34,4 @@
 
 I’m Lucas, an AI product manager and full-stack agent developer. I build digital coworkers and personal agents, with a focus on tool use, memory, human review and failure analysis.
 
-Try changing a source record or a calendar preference in [Agent Desk](https://lucasxing1.github.io/agent-desk/). The [design notes](https://github.com/lucasxing1/agent-desk/blob/main/DESIGN.md) explain a real routing error on a synthetic task and how a separate check caught it. For a guided introduction, [meet my digital twin](https://lucas-xing.lucasxing.chatgpt.site/?lang=en).
+Try changing a source record or a calendar preference in [Agent Desk](https://lucasxing1.github.io/agent-desk/). The [design notes](https://github.com/lucasxing1/agent-desk/blob/main/DESIGN.md) explain a real routing error on a synthetic task and how a separate check caught it. The [interactive study](https://lucasxing1.github.io/agent-desk/study.html) shows how changing option order affected the model on 24 synthetic tasks. For a guided introduction, [meet my digital twin](https://lucas-xing.lucasxing.chatgpt.site/?lang=en).
